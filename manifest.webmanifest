@@ -1,0 +1,26 @@
+{
+  "name": "Street to Empire: Zed Hustle: Chibolya Rise",
+  "short_name": "StreetEmpire",
+  "description": "Chapter 1 starter PWA scaffold for a mobile-first rise in Chibolya.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#120d0a",
+  "theme_color": "#d96d31",
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["games", "entertainment"]
+}
